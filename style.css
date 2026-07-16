@@ -8,13 +8,34 @@ html,body{
     width: 100%;
     height: 100%;  
 }
+.minicircle{
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background-color: #fff;
+    z-index: 99999;
+    position: absolute;
+    transition: cubic-bezier(0.19, 1, 0.22, 1) 1s;
+}
+.bounding{
+    display: flex;
+    align-items: end;
+    flex-direction: column;
+    width: fit-content;
+    overflow: hidden;
+}
+.bounding .boundingelem{
+    transform: translateY(100%);
+}
 .main{
     width: 100%; 
+    border-color: black;
 }
 .hero{
     height: 100vh;
     background-color: black;
     color:  white;
+    position: relative;
 }
 .nav{
     display: flex;
@@ -53,6 +74,9 @@ html,body{
     font-weight: normal;
 }
 .heading2{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
     margin-top: 100px;
     padding-right: 50px;
 }

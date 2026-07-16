@@ -1,0 +1,7 @@
+1] Smooth scrolling
+    attach loco srcoll css
+    attach locomotive srcoll min js
+    some code for loco github for js
+2] gsap
+    attach gsap
+3] Scroll Trigger

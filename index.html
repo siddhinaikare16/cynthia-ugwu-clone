@@ -9,8 +9,10 @@
   rel="stylesheet"
 />
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="loco.css">
 </head>
 <body>
+    <div class="minicircle"></div>
     <div class="main">
         <div class="hero">
             <div class="nav">
@@ -18,15 +20,27 @@
             <h4>MENU +</h4>
             </div>
             <div class="heading">
-                <h1>Product</h1>
+                <div class="bounding">
+                    <h1 class="boundingelem">Product</h1>
+                </div>
+                <div class="bounding">
                 <div class="block-text">
-                 <h1 id="secondh1">Designer</h1>
-                <h5>BASED IN TORONTO</h5>
+                 <h1 id="secondh1" class="boundingelem">Designer</h1>
+                </div>
+                <div class="block-text">
+                 <h5 class="boundingelem">BASED IN TORONTO</h5>
+                </div>
+                
                 </div>
             </div>
             <div class="heading2">
-                <h5>avaliable for freelance</h5>
-                <h5>work from may 23'</h5>
+                <div class="bounding">
+                    <h5 class="boundingelem">avaliable for freelance</h5>
+                </div>
+                <div class="bounding">
+                    <h5 class="boundingelem">work from may 23'</h5>
+                </div>
+                
             </div>
             <div class="hero-footer">
                 <a href="#">previously worked at yml <i class="ri-arrow-right-up-line"></i></a>
@@ -54,8 +68,7 @@
                 <h5>2022</h5>
             </div>
         </div>
-    </div>
-    <div class="about">
+        <div class="about">
         <img src="https://cynthiaugwu.com/images/cynthia.webp" alt="">
         <div class="textabout">
             <h5>(About me)</h5>
@@ -77,6 +90,10 @@
             <a href="#">linkedin</a><a href="#">twitter</a><a href="#">instagram</a><a href="">YOUTUBE</a>
         </div>
     </div>
-</body>
+    </div>
+    
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/gsap.min.js"></script>
+ <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.min.js"></script>
 <script src="script.js"></script>
+</body>
 </html>
