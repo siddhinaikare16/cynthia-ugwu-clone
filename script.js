@@ -50,7 +50,7 @@ function circleskew() {
         prevX = dets.clientX
         prevY = dets.clientY
 
-        console.log(Xdiff,Ydiff);
+        // console.log(Xdiff,Ydiff);
 
         circlemouse(Xscale,Yscale)
 
@@ -72,3 +72,33 @@ function circlemouse(Xscale,Yscale) {
 
 circlemouse()
 
+
+document.querySelectorAll(".elem").forEach(element => {
+    var rotate = 0
+    var diff2 = 0
+
+    element.addEventListener('mouseleave',function(dets){
+      
+    gsap.to(element.querySelector("img"),{
+        opacity:0,
+        ease:Power3,
+        duration:0.5
+    })
+})
+
+    element.addEventListener('mousemove',function(dets){
+      var diff = dets.clientY - element.getBoundingClientRect().top
+      diff2 = dets.clientX - rotate
+      rotate = dets.clientX
+      
+    gsap.to(element.querySelector("img"),{
+        opacity:1,
+        ease:Power3,
+        top:diff,
+        left:dets.clientX,
+        rotate:gsap.utils.clamp(-20,20,diff2*0.5)
+    })
+})
+})
+
+console.log(document.querySelector("img"));
